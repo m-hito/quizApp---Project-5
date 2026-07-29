@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="background-blur"></div>
+
+<div class="container">
+
+    <header>
+
+        <h1>🧠 Quiz Challenge</h1>
+
+        <p>
+            Test your knowledge.
+            Score as high as possible.
+        </p>
+
+    </header>
+
+    <div id="quiz-container">
+
+        <div
+            id="question-container"
+            class="hidden">
+
+            <div class="question-card">
+
+                <h2 id="question-text"></h2>
+
+            </div>
+
+            <ul id="choices-list">
+
+                <!-- JS -->
+
+            </ul>
+
+            <button
+                id="next-btn"
+                class="hidden">
+
+                ➜ Next Question
+
+            </button>
+
+        </div>
+
+        <div
+            id="result-container"
+            class="hidden">
+
+            <div class="result-card">
+
+                <div class="emoji">
+                    🎉
+                </div>
+
+                <h2>Your Score</h2>
+
+                <p id="score"></p>
+
+                <button id="restart-btn">
+
+                    🔄 Restart Quiz
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="start-btn">
+
+            🚀 Start Quiz
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+
+</html>
